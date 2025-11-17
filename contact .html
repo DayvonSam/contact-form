@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us</title>
+<link rel="stylesheet" href="try.css">
+</head>
+<body>
+<h1>Contact Us</h1>
+
+
+<form id="contactForm">
+<label for="name">Name:</label>
+<input type="text" id="name" name="name" required>
+
+
+<label for="email">Email:</label>
+<input type="email" id="email" name="email" required>
+
+
+<label for="phone">Phone:</label>
+<input type="tel" id="phone" name="phone">
+
+
+<label for="subject">Subject:</label>
+<select id="subject" name="subject" required>
+<option value="">--Select--</option>
+<option>Billing Question</option>
+<option>New Service Inquiry</option>
+<option>Missed Pickup</option>
+</select>
+
+
+<label for="message">Message:</label>
+<textarea id="message" name="message" required></textarea>
+
+
+<button type="submit">Send</button>
+</form>
+
+
+<div id="status"></div>
+
+
+<section class="info">
+<h2>Contact Information</h2>
+<p><strong>Phone:</strong> <a href="tel:+254700000000">+254 700 000 000</a></p>
+<p><strong>Email:</strong> <a href="mailto:info@example.com">info@example.com</a></p>
+<p><strong>Address:</strong> 123 Example Road, Nairobi, Kenya</p>
+<p><strong>Hours:</strong> Mon–Fri 8am–6pm</p>
+<p><a href="/services">Request Service</a></p>
+</section>
+<script src="add.js"></script>
+</body>
+</html>
